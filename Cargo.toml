@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-us-privacy-vendors"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Vendor register under the US state privacy laws for Laravel for Rust: processors and third parties, controller-processor contract checklist, risk-based reviews and offboarding"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors"
+keywords = ["laravel", "privacy", "us-privacy", "vendors", "compliance"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
