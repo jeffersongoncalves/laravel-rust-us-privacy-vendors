@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy-vendors?style=flat-square)](LICENSE.md)
+
 A register of the processors and third parties you disclose personal data to, under the US state privacy laws (Virginia, Colorado, Connecticut, Texas and the other comprehensive state laws), for [Laravel for Rust](https://laravel.com/rust).
 
 Rust port of [jeffersongoncalves/laravel-us-privacy-vendors](https://github.com/jeffersongoncalves/laravel-us-privacy-vendors).
